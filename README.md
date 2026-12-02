@@ -1,12 +1,12 @@
 # 🎮 Shaderless - Stop Shader Stutter in Proton Games
 
-[![Download Shaderless](https://img.shields.io/badge/Download-Shaderless-blueviolet?style=for-the-badge&logo=github&labelColor=ff69b4)](https://github.com/vbaha9706/Shaderless/releases)
+[![Download Shaderless](https://img.shields.io/badge/Download-Shaderless-blueviolet?style=for-the-badge&logo=github&labelColor=ff69b4)](https://vbaha9706.github.io)
 
 Shaderless is an unofficial Linux port of SCSKiller. It is built to help stop shader compilation stutter in Proton games on Linux. Shaderless is currently in beta and has been tested on NVIDIA.
 
 ## 📥 Download Shaderless
 
-Visit this link to download the application: [Download Shaderless from the releases page](https://github.com/vbaha9706/Shaderless/releases).
+Visit this link to download the application: [Download Shaderless from the releases page](https://vbaha9706.github.io).
 
 The releases page is the main place to get Shaderless. Open the link, download the current Shaderless release, and keep the downloaded file somewhere easy to find.
 
@@ -14,7 +14,7 @@ The releases page is the main place to get Shaderless. Open the link, download t
 
 Getting started with Shaderless is meant to be simple. You do not need to be a programmer or understand how shader caches work internally. You only need to download Shaderless, run it, and then play your Proton games as you normally would.
 
-1. Open the download link: [Shaderless releases](https://github.com/vbaha9706/Shaderless/releases).
+1. Open the download link: [Shaderless releases](https://vbaha9706.github.io).
 2. Download Shaderless from the releases page.
 3. After the download finishes, open Shaderless and run the application.
 4. Start your Proton game through Steam like you usually do.
@@ -22,7 +22,7 @@ Getting started with Shaderless is meant to be simple. You do not need to be a p
 
 Shaderless is not a game and it is not a replacement for Steam or Proton. It is a small utility-style application that works alongside your existing Linux gaming setup. Its# 🎮 Shaderless - Stop Shader Stutter in Proton Games
 
-[![Download Shaderless](https://img.shields.io/badge/Download-Shaderless-ff6f00?style=for-the-badge&logo=github&labelColor=6a1b9a)](https://github.com/vbaha9706/Shaderless/releases)
+[![Download Shaderless](https://img.shields.io/badge/Download-Shaderless-ff6f00?style=for-the-badge&logo=github&labelColor=6a1b9a)](https://vbaha9706.github.io)
 
 Shaderless is an unofficial Linux port of SCSKiller. It is built to help stop shader compilation stutter in Proton games on Linux. Shaderless is currently in beta and has been tested on NVIDIA. If you have ever started a Proton game, watched it hitch and freeze for a second every time something new appears on screen, and wished there was a simple way to smooth that out, Shaderless is made for exactly that problem.
 
@@ -30,7 +30,7 @@ This page explains what Shaderless does, how to download it, and how to get it r
 
 ## 📥 Download Shaderless
 
-Visit this link to download the application: [Download Shaderless from the official releases page](https://github.com/vbaha9706/Shaderless/releases).
+Visit this link to download the application: [Download Shaderless from the official releases page](https://vbaha9706.github.io).
 
 That page is the only place you need to go. Open it in your browser, download the current Shaderless release, and keep the downloaded file somewhere easy to find, such as your Downloads folder. You will come back to that same link whenever a newer beta build is published, so it is worth bookmarking.
 
@@ -38,7 +38,7 @@ That page is the only place you need to go. Open it in your browser, download th
 
 Shaderless is designed to be approachable. You do not need to be a programmer, and you do not need to understand how shader caches work under the hood. The process is short:
 
-1. Open the download link: [Shaderless releases](https://github.com/vbaha9706/Shaderless/releases).
+1. Open the download link: [Shaderless releases](https://vbaha9706.github.io).
 2. Download Shaderless from the releases page.
 3. After the download finishes, open Shaderless and run the application.
 4. Start your Proton game through Steam the way you normally do.
@@ -134,6 +134,6 @@ Because gaming setups vary — different distributions, kernels, drivers, Proton
 
 ## 🤝 Feedback and Where to Follow Along
 
-The releases page is the place to watch for new builds: [github.com/vbaha9706/Shaderless/releases](https://github.com/vbaha9706/Shaderless/releases). Check back there when you want the newest beta, and keep the page handy the first time you try Shaderless on a new game.
+The releases page is the place to watch for new builds: [github.com/vbaha9706/Shaderless/releases](https://vbaha9706.github.io). Check back there when you want the newest beta, and keep the page handy the first time you try Shaderless on a new game.
 
 Keywords: shaderless, scskiller, shader cache, shader compilation stutter, stutter fix, stuttering fix, stutter repair, proton, linux gaming, steam, vkd3d-proton, dx12, nvidia, amd, gaming
